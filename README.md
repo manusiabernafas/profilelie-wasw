@@ -1,5 +1,10 @@
 <img src="https://raw.githubusercontent.com/manusiabernafas/manusiabernafas/main/header.svg" width="100%" alt="Banner M. Lie Ulin Nuha">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manusiabernafas/manusiabernafas/gitascii/profiles/default/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manusiabernafas/manusiabernafas/gitascii/profiles/default/light.svg">
+  <img alt="GitAscii Profile" src="https://raw.githubusercontent.com/manusiabernafas/manusiabernafas/gitascii/profiles/default/dark.svg" width="100%">
+</picture>
 
 # 💫 About Me:
 I'm an Information Systems student passionate about software development, data analysis, Web3, and AI agent automation. Aside from academics, I lead a faculty communication department (Depkominfo) and run digital ventures like Awshopedia and Lvara.

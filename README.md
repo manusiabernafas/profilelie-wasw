@@ -1,3 +1,6 @@
+<img src="https://raw.githubusercontent.com/manusiabernafas/manusiabernafas/main/header.svg" width="100%" alt="Banner M. Lie Ulin Nuha">
+
+
 # 💫 About Me:
 I'm an Information Systems student passionate about software development, data analysis, Web3, and AI agent automation. Aside from academics, I lead a faculty communication department (Depkominfo) and run digital ventures like Awshopedia and Lvara.
 
